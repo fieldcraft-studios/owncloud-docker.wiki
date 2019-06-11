@@ -1,4 +1,4 @@
-## Docker installation
+## 1. Docker installation
 
 1. [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) into the NAS box as [`admin`](https://en.wikipedia.org/wiki/Superuser).
 2. In the [`home directory`](https://en.wikipedia.org/wiki/Home_directory) (`/share/CACHEDEV2_DATA/home/` on the Hard Disk Drive array), create 4 folders:
