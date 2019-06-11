@@ -13,7 +13,7 @@
 7. Create `.env` file, with contents from `.env ownCloud` from qnap Slack channel
 8. Run `docker-compose up -d` command
 
-## Admin browser setup
+## 2. Admin browser setup
 
 1. Open browser at http://localhost:4490
 2. Fill in username and password with details from `ownCloud & ResourceSpace login details` file in qnap Slack channel
