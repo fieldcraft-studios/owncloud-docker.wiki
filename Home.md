@@ -1,10 +1,19 @@
-Welcome to the owncloud-docker wiki!
+## Docker installation
 
-## How to install on NAS box
+1. [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) into the NAS box as [`admin`](https://en.wikipedia.org/wiki/Superuser).
+2. In the [`home directory`](https://en.wikipedia.org/wiki/Home_directory) (`/share/CACHEDEV2_DATA/home/` on the Hard Disk Drive array), create 4 folders:
+    1. `owncloud/volumes/files`
+    2. `owncloud/volumes/mysql`
+    3. `owncloud/volumes/backup`
+    4. `owncloud/volumes/redis`
+3. [`cd`](https://en.wikipedia.org/wiki/Cd_(command)) into `owncloud`
+4. [`wget`](https://en.wikipedia.org/wiki/Wget) latest [Fieldcraft owncloud-docker zipfile](https://github.com/fieldcraft-studios/owncloud-docker/archive/master.zip)
+5. `unzip` then delete file, rename unzipped folder `owncloud`
+6. `cd owncloud`
+7. Create `.env` file, with contents from `.env ownCloud` from qnap Slack channel
+8. Run `docker-compose up -d` command
 
-1. `ssh` into NAS box as `root`
-2. Clone or `wget` this repository
-3. `cd` into repo directory
-4. Run `docker-compose up -d`
+## Admin browser setup
 
-To shut down the Docker containers, run `docker-compose down`
+1. Open browser at http://localhost:4490
+2. Fill in username and password with details from `ownCloud & ResourceSpace login details` file in qnap Slack channel
